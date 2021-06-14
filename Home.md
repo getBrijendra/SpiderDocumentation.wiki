@@ -6,4 +6,5 @@ Welcome to the SpiderDocumentation wiki!
 
 description - text box, options - dropdown(inappropriate behaviour, phishing, other)
 
-#### 2 Admin Panel - 
+#### 2 Admin Panel - View all in a list . On clicking, open up a modal to review. 
+
