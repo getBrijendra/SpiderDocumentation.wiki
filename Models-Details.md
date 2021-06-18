@@ -13,7 +13,7 @@ Session Model -
 sessionID, HostUserIDs =[], participantsUserID =[], slotInfo
 -------------------------------------------------------------------
 
-Payment Model
+Payment Model --
 payID, sessionID, eventType <>, seller=[], buyers=[], payments = {timestamp, paymentStatus, TxDetails}
 
 eventType = <SessionScheduled, SessionDone, Cancelled, Rescheduled> //money is actually transferred in case of SessionScheduled, SessionDone, Cancelled.
